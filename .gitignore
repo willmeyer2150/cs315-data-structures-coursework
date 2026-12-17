@@ -30,5 +30,5 @@ a.out
 all_uniq_tokens_imdb_and_newsgroups.txt
 
 # Pre-canonical Project 5 Part 2 working copies retained locally
-projects/HashMapAnalysis_StudentFiles/
-projects/HashMapAnalysis_StudentFiles_Initial_Histogram/
+labs/HashMapAnalysis_StudentFiles/
+labs/HashMapAnalysis_StudentFiles_Initial_Histogram/
